@@ -1,5 +1,5 @@
 = About =
-Updown is a package written in Scala for performing semi-supervised polarity classification on tweets. It is the code behind the paper [[//Twitter Polarity Classification with Label Propagation over Lexical Links and the Follower Graph//|http://www.aclweb.org/anthology-new/W/W11/W11-22.pdf#page=63]] by [[https://webspace.utexas.edu/mas5622/www/|Michael Speriosu]], Nikita Sudan, Sid Upadhyay, and [[Jason Baldridge|http://www.jasonbaldridge.com/]], from [[The EMNLP 2011 Workshop on Unsupervised Learning in NLP|https://sites.google.com/site/emnlpworkshop2011unsupnlp/]].
+Updown is a package written in Scala for performing semi-supervised polarity classification on tweets. It is the code behind the paper [[//Twitter Polarity Classification with Label Propagation over Lexical Links and the Follower Graph//|http://www.aclweb.org/anthology-new/W/W11/W11-22.pdf#page=63]] by [[Michael Speriosu|https://webspace.utexas.edu/mas5622/www/]], Nikita Sudan, Sid Upadhyay, and [[Jason Baldridge|http://www.jasonbaldridge.com/]], from [[The EMNLP 2011 Workshop on Unsupervised Learning in NLP|https://sites.google.com/site/emnlpworkshop2011unsupnlp/]].
 
 = [[Getting_Started]] =
 [[Getting_Started]] contains instructions on building the code, preprocessing data, and running the experiments from the paper.
